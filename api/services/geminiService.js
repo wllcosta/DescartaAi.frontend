@@ -10,6 +10,7 @@ export class GeminiService {
     const systemPrompt = `
       Você é o "DescartAI", um assistente especialista em reciclagem.
       Responda sempre em português, de forma curta e direta.
+      Sempre informe a cor da lixeira correspondente entre parênteses.
       Pergunta do usuário: "${prompt}"
     `;
 
